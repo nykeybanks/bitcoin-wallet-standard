@@ -82,7 +82,7 @@
   },
   "packageManager": "yarn@4.16.0",
   "engines": {
-    "node": "^18.20 || ^20.17 || >=22"
+    "node": "24.x"
   },
   "publishConfig": {
     "access": "public",
