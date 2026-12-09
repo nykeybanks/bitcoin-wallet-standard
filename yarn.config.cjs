@@ -235,8 +235,8 @@ module.exports = defineConfig({
     workspace.set('repository.type', 'git');
     workspace.set('repository.url', `${workspaceRepository}.git`);
 
-    // The package must specify the expected minimum Node versions
-    workspace.set('engines.node', '^18.20 || ^20.17 || >=22');
+    // The package must use Node.js 24.
+    workspace.set('engines.node', '24.x');
 
     // The package must provide the location of the CommonJS-compatible
     // entrypoint and its matching type declaration file.
